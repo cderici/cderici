@@ -11,18 +11,18 @@
 <!--START_SECTION:waka-->
 
 ```go
-From: 16 November 2026 - To: 23 November 2026
+From: 17 November 2026 - To: 24 November 2026
 
-Lean4                  26 hrs 15 mins        █████████▒░░░░░░░░░░░░░░░   37.77 %
-Markdown               24 hrs 34 mins        █████████░░░░░░░░░░░░░░░░   35.34 %
-Other                  6 hrs 43 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.67 %
-Text                   6 hrs 21 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.15 %
-Python                 4 hrs 53 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   07.03 %
-Writing/Taking Notes   16 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 %
-Diff                   13 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 %
-HTML                   8 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 %
-C                      2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 %
-Research/writing       1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 %
+Markdown               44 hrs 31 mins        █████████▓░░░░░░░░░░░░░░░   38.77 %
+Lean4                  41 hrs 14 mins        █████████░░░░░░░░░░░░░░░░   35.90 %
+Text                   11 hrs 46 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.25 %
+Python                 8 hrs 13 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   07.16 %
+Other                  7 hrs 2 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.13 %
+Diff                   45 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 %
+Writing/Taking Notes   21 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 %
+JavaScript             18 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 %
+Research/writing       16 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 %
+HTML                   11 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 %
 ```
 
 <!--END_SECTION:waka-->
