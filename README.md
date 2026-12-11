@@ -11,17 +11,9 @@
 <!--START_SECTION:waka-->
 
 ```go
-From: 02 December 2026 - To: 09 December 2026
+From: 03 December 2026 - To: 10 December 2026
 
-Markdown               9 hrs 16 mins         ███████████████░░░░░░░░░░   59.64 %
-Lean4                  2 hrs 8 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.77 %
-Text                   1 hr 48 mins          ███░░░░░░░░░░░░░░░░░░░░░░   11.60 %
-Other                  1 hr 46 mins          ███░░░░░░░░░░░░░░░░░░░░░░   11.44 %
-Python                 19 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.13 %
-JSON                   10 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.10 %
-Diff                   2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 %
-Writing/Taking Notes   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 %
-TOML                   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
+Other   0 secs                █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
